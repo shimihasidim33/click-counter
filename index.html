@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>מונה לחיצות</title>
+<style>
+body { font-family: Arial; text-align: center; margin-top: 80px; }
+button1{  font-size: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: 2px solid black;}
+button2 { background-color: red; font-size: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  border: 2px solid black; }
+#count { margin-top: 20px; font-size: 24px; }
+</style>
+</head>
+<body>
+<button1 id="counterBtn1">לחץ כאן</button1>
+<button2 id="counterBtn2">לאיפוס לחץ כאן</button2>
+
+
+
+<div id="count">מספר לחיצות: 0</div>
+<script>
+let count = 0;
+const btn = document.getElementById('counterBtn1');
+const countDiv = document.getElementById('count');
+btn.addEventListener('click', () => {
+  count++;
+  countDiv.textContent = 'מספר לחיצות: ' + count;
+});
+
+const btnReset = document.getElementById('counterBtn2');
+btnReset.addEventListener('click', () => {
+  count=0;
+  countDiv.textContent = 'מספר לחיצות: ' + count;
+});
+</script>
+</body>
+</html>
